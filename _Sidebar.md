@@ -1,9 +1,8 @@
-# 📋[BoostPress](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki)
+# 📋[BoostPress](https://github.com/boostcampwm-2022/web11-BOOSTPRESS)
 
 ## About Web 11
-+ Web 11 소개
-+ Ground Rule
-+ 팀 컨벤션
++ [Web 11 소개](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki)
++ [Ground Rule 및 Convention](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## Project
 + [기획서](https://www.figma.com/file/8Iw8LR4GdeUCclMSqyjjJp/%EA%B8%B0%ED%9A%8D?node-id=0%3A1)
@@ -17,7 +16,10 @@
 + 
 
 ## 회고
-+ 
++ [1주차 회고](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/week-1%ED%9A%8C%EA%B3%A0)
 
 ## 멘토링 및 회의록
-+ 
++ [1주차 2일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.08-%ED%9A%8C%EC%9D%98)
++ [1주차 3일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.09-%ED%9A%8C%EC%9D%98)
++ [1주차 4일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.10-%ED%9A%8C%EC%9D%98)
++ []
