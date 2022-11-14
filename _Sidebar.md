@@ -11,6 +11,7 @@
 + [ERD 구조](https://www.erdcloud.com/d/egg2TzvEhiCmKE2Sz)
 + [기술 스택](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 + [Feature List](https://carnelian-cry-b19.notion.site/Feature-List-b7b5d4ece3554ab19fac64b45ff4f88a)
++ [기타 문서 모음](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/%EA%B8%B0%ED%83%80-%EB%AC%B8%EC%84%9C-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%A7%81%ED%81%AC)
 
 ## 데일리 스크럼 및 스프린트 계획
 + [2주차 스프린트 계획](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
