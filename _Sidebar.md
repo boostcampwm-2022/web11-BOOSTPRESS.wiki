@@ -6,7 +6,7 @@
 
 ## Project
 + [기획서](https://www.figma.com/file/8Iw8LR4GdeUCclMSqyjjJp/%EA%B8%B0%ED%9A%8D?node-id=0%3A1)
-+ backlog
++ [backlog](https://www.notion.so/9bd8ca7fe93c47078cbce674860a1399?v=3f584b62c7a445a9b2cb945e56e14df3)
 + [API 명세](https://carnelian-cry-b19.notion.site/API-4dd170b23b0f4ca08d2676bed45030f9)
 + [ERD 구조](https://www.erdcloud.com/d/egg2TzvEhiCmKE2Sz)
 + [기술 스택](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
