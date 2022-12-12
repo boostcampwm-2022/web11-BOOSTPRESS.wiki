@@ -23,8 +23,5 @@
 + [3주차 회고](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/week-3-%ED%9A%8C%EA%B3%A0)
 + [4주차 회고](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/week4-%ED%9A%8C%EA%B3%A0)
 
-## 멘토링 및 회의록
-+ [1주차 2일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.08-%ED%9A%8C%EC%9D%98)
-+ [1주차 3일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.09-%ED%9A%8C%EC%9D%98)
-+ [1주차 4일차 회의](https://github.com/boostcampwm-2022/web11-BOOSTPRESS/wiki/11.10-%ED%9A%8C%EC%9D%98)
-+ []
+## 회의록
++ [회의록 노션](https://carnelian-cry-b19.notion.site/e506bc4e7b37441e946b28eda3984b20?v=d22f43b40b6f46b6a8f127e53b600d61)
